@@ -1,0 +1,17 @@
+{
+  "name": "Twilight princess hd",
+  "titleIds": [
+    "000500001019E500"
+  ],
+  "mods": [
+    {
+      "id": "new-mod-7",
+      "name": "Dialog restoration",
+      "type": "mod",
+      "version": "1",
+      "author": "me",
+      "description": "a",
+      "download": "https://github.com/trentm1080-lgtm/Blu-s-wii-u-1/blob/main/twilightprincesshd_ganondorfspeech_7c01c.7z"
+    }
+  ]
+}
