@@ -1,0 +1,17 @@
+{
+  "name": "Captain Toad: Treasure Tracker",
+  "titleIds": [
+    "0005000010180600"
+  ],
+  "mods": [
+    {
+      "id": "new-mod",
+      "name": "Recolor",
+      "type": "mod",
+      "version": "1",
+      "author": "Me",
+      "description": "see name",
+      "download": "https://github.com/trentm1080-lgtm/Blu-s-wii-u-1/raw/39ebc60055f52058fe076eae4b1ba18b71e674ef/captaintoad_4b61f.rar"
+    }
+  ]
+}
