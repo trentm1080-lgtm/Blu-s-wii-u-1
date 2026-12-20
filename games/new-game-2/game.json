@@ -1,0 +1,17 @@
+{
+  "name": "Mario Tennis: Ultra Smash",
+  "titleIds": [
+    "00050000101A3500"
+  ],
+  "mods": [
+    {
+      "id": "new-mod-3",
+      "name": "Gold mario",
+      "type": "mod",
+      "version": "1",
+      "author": "me",
+      "description": "filler",
+      "download": "https://github.com/trentm1080-lgtm/Blu-s-wii-u-1/raw/39ebc60055f52058fe076eae4b1ba18b71e674ef/playable_gold_mario.zip"
+    }
+  ]
+}
